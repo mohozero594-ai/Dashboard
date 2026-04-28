@@ -1,0 +1,165 @@
+@media screen and (max-width: 1200px) {
+}
+
+@media screen and (max-width: 992px) {
+  .dashboard {
+    --asidewidth-mainmarg: 10%;
+  }
+  .dashboard main {
+    width: 90%;
+  }
+
+  .dashboard aside .logo .n {
+    display: none;
+  }
+
+  .dashboard aside nav li a span.n {
+    display: none;
+  }
+
+  .dashboard aside .action .n {
+    display: none;
+  }
+
+  .dashboard aside .action .buttons button span.n {
+    display: none;
+  }
+
+  main .money-info .container .card p:first-child {
+    font-size: 12px;
+  }
+
+  main .money-info .container .card p:nth-child(2) {
+    font-size: 28px;
+  }
+
+  main .money-info .container .card p.g {
+    font-size: 16px;
+  }
+
+  main .money-info .container .card p.r {
+    font-size: 16px;
+  }
+
+  main .all .container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 16px 16px;
+    grid-template-areas:
+      "new-activities payent-expenses"
+      "last-deal last-deal"
+      "last-deal last-deal"
+      "monthly-bills summary"
+      "overview payment-method"
+      "overview payment-method";
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .dashboard aside {
+    display: none;
+  }
+  .dashboard {
+    --asidewidth-mainmarg: 0%;
+  }
+
+  .dashboard main {
+    width: 100%;
+    padding: 15px;
+  }
+
+  main header .content .right .icon {
+    width: fit-content;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  main header .content .right .text h1 {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  main header .content .right .text p {
+    font-size: 10px;
+    font-weight: 600;
+  }
+
+  main header .content .right .state {
+    padding: 3px 8px;
+    font-size: 14px;
+  }
+
+  main header .content .right .state i {
+    font-size: 6px;
+    margin-left: 6px;
+  }
+
+  main header .content .left .buttons button {
+    padding: 6px;
+  }
+
+  main header .content .left .info p {
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  main header .content .left .info .text p:last-child {
+    display: none;
+  }
+
+  main header .content .left .info img {
+    width: 35px;
+  }
+
+  main .money-info .container {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    row-gap: 10px;
+    grid-template-areas:
+      "card1 card1 card1 "
+      "card2 card2 card2"
+      "card3 card3 card3";
+  }
+
+  main .money-info .container .card p:first-child {
+    font-size: 14px;
+  }
+
+  main .money-info .container .card p:nth-child(2) {
+    font-size: 36px;
+  }
+
+  main .all .container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 16px 16px;
+    grid-template-areas:
+      "new-activities"
+      "last-deal"
+      "monthly-bills"
+      "overview"
+      "payent-expenses"
+      "summary"
+      "payment-method";
+  }
+}
+
+@media screen and (max-width: 600px) {
+  main header .content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  main header .content .left {
+    justify-content: space-between;
+    align-self: stretch;
+    margin-top: 10px;
+  }
+
+  main header .content .left .info .text {
+    display: none;
+  }
+  main header .content .left .info {
+    padding: 2px 6px;
+  }
+}
